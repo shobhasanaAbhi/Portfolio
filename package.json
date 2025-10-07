@@ -38,5 +38,20 @@
     "typescript-eslint": "^8.39.1",
     "vite": "^7.1.2",
     "vite-tsconfig-paths": "^5.1.4"
-  }
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shobhasanaAbhi/reactportfolio.git"
+  },
+  "keywords": [
+    "portfolio"
+  ],
+  "author": "Abhi Patel",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shobhasanaAbhi/reactportfolio/issues"
+  },
+  "homepage": "https://github.com/shobhasanaAbhi/reactportfolio#readme"
 }
